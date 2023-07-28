@@ -54,7 +54,7 @@ val schema: SchemaStrategy<String, Test> = ...
 
 val repo = repo<String, Test> {
     folder = Paths.get("data/test")
-    this.schema = schema
+    schemaStrategy = schema
 }
 ```
 
