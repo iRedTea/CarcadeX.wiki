@@ -30,7 +30,7 @@ All these functions convert a string to time.</br>
 
 `uuidByName(String)` - Returns uuid of player by name
 
-<h3>RunnableX</h3>
+# RunnableX
 Simplified syntax for BukkitRunnable</br>
 For example:
 
@@ -42,7 +42,7 @@ For example:
 
 `translateHexColorCodes(String)` - translates hex and legacy colors
 
-<h3>UUIDSerializer</h3>
+# UUIDSerializer
 Serializer of UUID for kotlinx.serialization
 
 
