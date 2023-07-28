@@ -1,4 +1,4 @@
-<h3>MaterialUtils</h3>
+# MaterialUtils
 <p>Contains several methods for working with Material</p>
 
 `getMaterialFromString(String)` - Returns the material with the specified name or Material.AIR
@@ -8,10 +8,10 @@
 `count(Inventory inventory, Material type)` - Count of items with type 'type' in inventory
 
 
-<h3>NumUtils</h3>
+# NumUtils
 <p>Utils for parsing time from string</p>
 
-`formatDurationTime(long)` - Time in milis to string in format hours:minutes:seconds
+`formatDurationTicks(long)` - Time in ticks to string in format hours:minutes:seconds
 
 `ticksFromString, millisFromString, secondsFromString, minutesFromString, hoursFromString, daysFromString`</br>
 All these functions convert a string to time.</br>
@@ -26,7 +26,7 @@ All these functions convert a string to time.</br>
      </ul>
 <p>For example: "20 1s 2h"</p>
 
-<h3>PlayerUtils</h3>
+# PlayerUtils
 
 `uuidByName(String)` - Returns uuid of player by name
 
@@ -38,7 +38,7 @@ For example:
 ((RunnableX)() -> System.out.println("test")).runTask(plugin);
 ```
 
-<h3>MD5ColorUtils</h3>
+# MD5ColorUtils
 
 `translateHexColorCodes(String)` - translates hex and legacy colors
 
