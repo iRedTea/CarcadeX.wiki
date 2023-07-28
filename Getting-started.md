@@ -21,7 +21,7 @@ dependencies {
 
 plugin.yml:
 
-``yml
+```yml
 libraries:
   - "io.github.iredtea:carcadex:1.1.5"
 ```
