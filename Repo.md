@@ -1,5 +1,6 @@
 <p>You can use Repo.<K, V>builder() to create the repository you need.<p>
-<h3>Binary repository</h3>
+
+## Binary repository
 <p>This repository requires the least effort to initialize it.<p>
 <p>You need only class, that implements Serializable and contains fields that types are primitive or implements Serializable</p>
 <p>For example:</p>
