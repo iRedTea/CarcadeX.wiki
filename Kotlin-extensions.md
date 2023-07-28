@@ -37,7 +37,7 @@ val repo = repo<String, Test> {
 
 ### Using plugin
 ```kotlin
-val plugin: Plugin = TODO()
+val plugin: Plugin = this
 val json = Json { prettyPrint = true }
 
 val repo = repo<String, Test> {
