@@ -50,7 +50,7 @@ val repo = repo<String, Test> {
 
 ### Using schema
 ```kotlin
-val schema: SchemaStrategy<K, V> = ...
+val schema: SchemaStrategy<String, Test> = ...
 
 val repo = repo<String, Test> {
     folder = Paths.get("data/test")
