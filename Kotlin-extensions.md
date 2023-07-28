@@ -7,7 +7,7 @@ For class
 data class Test(val id: Int, val name: String)
 ```
 
-## Sample way
+### Sample way
 ```kotlin
 val json = Json { prettyPrint = true }
     
@@ -24,7 +24,7 @@ val repo = repo<String, Test> {
 }
 ```
 
-## Alternate case
+### Alternate case
 ```kotlin
 val json = Json { prettyPrint = true }
 
@@ -35,7 +35,7 @@ val repo = repo<String, Test> {
 }
 ```
 
-## Using plugin
+### Using plugin
 ```kotlin
 val plugin: Plugin = TODO()
 val json = Json { prettyPrint = true }
