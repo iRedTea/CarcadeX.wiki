@@ -48,6 +48,16 @@ val repo = repo<String, Test> {
 }
 ```
 
+### Using schema
+```kotlin
+val schema: SchemaStrategy<K, V> = ...
+
+val repo = repo<String, Test> {
+    folder = Paths.get("data/test")
+    this.schema = schema
+}
+```
+
 # Messages builder
 
 ```kotlin
