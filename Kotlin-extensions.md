@@ -1,0 +1,73 @@
+# Repo builder
+
+For class
+
+```kotlin
+@Serializable
+data class Test(val id: Int, val name: String)
+```
+
+## Sample way
+```kotlin
+val json = Json { prettyPrint = true }
+    
+val repo = repo<String, Test> {
+    folder = Paths.get("data")
+
+    save {
+        json.encodeToString(it)
+    }
+    
+    load {
+        json.decodeFromString(it)
+    }
+}
+```
+
+## Alternate case
+```kotlin
+val json = Json { prettyPrint = true }
+
+val repo = repo<String, Test> {
+    folder = Paths.get("data/test")
+    save = json::encodeToString
+    load = json::decodeFromString
+}
+```
+
+## Using plugin
+```kotlin
+val plugin: Plugin = TODO()
+val json = Json { prettyPrint = true }
+
+val repo = repo<String, Test> {
+    this.plugin = plugin
+    folderName = "tests"
+    save = json::encodeToString
+    load = json::decodeFromString
+}
+```
+
+# Messages builder
+
+```kotlin
+messages {
+    legacy = false //will legacy format be used? not requires, default - false
+    this.plugin = this //your plugin, requires
+    
+    //Chose one:
+    fileName = "messages.yml" //name of messages file, not requires, default - messages.yml
+    file = File("messages") //messages file, not requires, default - File(plugin.dataFolder, fileName)
+    
+    verifier = FileMessageVerifier(...) //messages verifier, not requires, it has default verifier if set plugin and fileName
+}
+```
+
+# Other functions
+
+```kotlin
+fun CommandSender.send(message: Message) //sends message to player
+fun CommandSender.sendMessage(message: Message) //just allias for send(Message)
+
+fun matchMaterial(material: String): Material //get material from string
+```
