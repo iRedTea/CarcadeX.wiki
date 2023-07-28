@@ -50,7 +50,7 @@ val repo = repo<String, Test> {
 
 ### Using schema
 ```kotlin
-val schema: SchemaStrategy<String, Test> = ...
+val schema: SchemaStrategy<String, Test> = ..
 
 val repo = repo<String, Test> {
     folder = Paths.get("data/test")
@@ -69,7 +69,7 @@ messages {
     fileName = "messages.yml" //name of messages file, not requires, default - messages.yml
     file = File("messages") //messages file, not requires, default - File(plugin.dataFolder, fileName)
     
-    verifier = FileMessageVerifier(...) //messages verifier, not requires, it has default verifier if set plugin and fileName
+    verifier = FileMessageVerifier(..) //messages verifier, not requires, it has default verifier if set plugin and fileName
 }
 ```
 
