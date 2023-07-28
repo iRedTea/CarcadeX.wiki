@@ -1,6 +1,6 @@
 <p>You can use Repo.<K, V>builder() to create the repository you need.<p>
 
-## Binary repository
+# Binary repository
 <p>This repository requires the least effort to initialize it.<p>
 <p>You need only class, that implements Serializable and contains fields that types are primitive or implements Serializable</p>
 <p>For example:</p>
@@ -31,7 +31,7 @@ MutableRepo<String, User> repo = Repo.<String, User> builder()
 private static final long serialVersionUID = 6529685098267757690L;
 ```
 
-## Serializator repository
+# Serializator repository
 <p>To use this type of repository, you must create your own implementation of CommonSerializer<T>.</p>
 <p>For example:</p>
 
@@ -80,7 +80,7 @@ MutableRepo<String, User> repo = Repo.<String, User> builder()
         .build();
 ```
 
-## Schema repo
+# Schema repo
 <p>If you need a complete customization of the process of saving to memory (for example, if you want to use a database), then you can create a class that implements SchemaStrategy and use the builder from the example.</p>
 
 ```java
@@ -167,7 +167,7 @@ Repo.<Integer, User> builder().
                 .build();
 ```
 
-## Customizing builder
+# Customizing builder
 <p>In addition to directly installing the repository folder, you can:<p>
 
 ```java
@@ -235,7 +235,7 @@ Repo.builder()
           .build();
 ```
 
-## YamlRepo
+# YamlRepo
 <p>Implementation of immutable repo. Takes data from a file in YAML markup. Requires implementing ParseStrategy#fromYaml(FileConfiguration) to get the parse from the file.</p>
 <p>For example:</p>
 
