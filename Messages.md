@@ -1,5 +1,7 @@
 <a href="https://docs.advntr.dev/minimessage/format.html">Using MiniMessages format</a>
 
+# Sample usage
+
 messages.yml in resource (jar) folder:
 ```yaml
 error: "<red>Error!</red>"
@@ -23,21 +25,21 @@ public void onEnable() {
 }
 ```
 
-Ways of getting Message object:
-1. Load messages.yml from jar by default: 
+# Ways of getting Message object
+### 1. Load messages.yml from jar by default
 ```java
 Messages messages = Messages.of(this);
 ```
-2. Load custom file from jar by default:
+### 2. Load custom file from jar by default
 ```java
 Messages messages = Messages.of(this, "filename.yml");
 ```
-3. Load using ConfigurationSection: 
+### 3. Load using ConfigurationSection
 ```java
 Messages messages = Messages.of(getConfig().getConfigurationSection("messages"), this);
 ```
 
-For old versions(<1.18):
+## For old versions(<1.18)
 ```java
 Messages messages = Messages.legacy(this); //the creation methods are similar to '.of' methods
 ```
