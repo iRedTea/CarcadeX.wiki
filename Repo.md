@@ -19,7 +19,7 @@ class User implements Serializable {
 
 ```java
 MutableRepo<String, User> repo = Repo.<String, User> builder()
-        .dir(Paths.get("data")
+        .folder(File("data")
         .binary()
         .build();
 ```
@@ -75,7 +75,7 @@ public class PurchaseSerializer implements CommonSerializer<Purchase> {
 
 ```java
 MutableRepo<String, User> repo = Repo.<String, User> builder()
-        .dir(Paths.get("data")
+        .folder(File("data")
         .serializer(new PurchaseSerializer())
         .build();
 ```
@@ -173,7 +173,7 @@ Repo.<Integer, User> builder().
 ```java
 //A) Set name of dir (the path to it is the root folder of the program)
 Repo.builder()
-        .dir("data-dir")
+        .folder("data-dir")
         .serializer(new PurchaseSerializer())
         .build();
 
@@ -182,7 +182,7 @@ Repo.builder()
 @Override
 public void onEnable() {
     Repo.builder()
-            .dir("data-dir")
+            .folder("data-dir")
             .plugin(this)
             .serializer(new PurchaseSerializer())
             .build();
@@ -241,7 +241,7 @@ Repo.builder()
 
 ```java
 Repo<String, List<Integer>> capacity = new YamlRepo<>(
-    new File(getDataFolder(), "capacity.yml").toPath(),
+    new File(getDataFolder(), "capacity.yml"),
     this,
     conf -> conf.getKeys(false).stream().collect(Collectors.toMap(
         value -> value,
