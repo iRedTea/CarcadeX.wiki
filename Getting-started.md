@@ -28,5 +28,5 @@ libraries:
 
 Supporting
 ---------------
-<p>Paper 1.16.x or higher</p>
+<p>Paper 1.16.x or higher (not tested but may be it will be works on 1.12+)</p>
 <p>Java 8 or higher</p>
