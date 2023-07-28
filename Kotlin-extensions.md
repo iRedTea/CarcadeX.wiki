@@ -9,10 +9,12 @@ data class Test(val id: Int, val name: String)
 
 ### Sample way
 ```kotlin
+import me.redtea.carcadex.kotlin.extensions.*
+
 val json = Json { prettyPrint = true }
     
 val repo = repo<String, Test> {
-    folder = Paths.get("data")
+    folder = File("data")
 
     save {
         json.encodeToString(it)
@@ -26,17 +28,22 @@ val repo = repo<String, Test> {
 
 ### Alternate case
 ```kotlin
+import me.redtea.carcadex.kotlin.extensions.*
+
 val json = Json { prettyPrint = true }
 
 val repo = repo<String, Test> {
-    folder = Paths.get("data/test")
+    folder = File("data/test")
     save = json::encodeToString
     load = json::decodeFromString
+    filenameExtension = ".json" //no reqiured, default - empty string
 }
 ```
 
 ### Using plugin
 ```kotlin
+import me.redtea.carcadex.kotlin.extensions.*
+
 val plugin: Plugin = this
 val json = Json { prettyPrint = true }
 
@@ -50,10 +57,12 @@ val repo = repo<String, Test> {
 
 ### Using schema
 ```kotlin
+import me.redtea.carcadex.kotlin.extensions.*
+
 val schema: SchemaStrategy<String, Test> = ..
 
 val repo = repo<String, Test> {
-    folder = Paths.get("data/test")
+    folder = File("data/test")
     schemaStrategy = schema
 }
 ```
