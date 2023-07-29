@@ -50,6 +50,11 @@ val repo = repo<String, Test>("tests", plugin) {
 
    fileExt = "json" //not requires
 }
+
+//or
+
+val testRepo = repo<String, Test>(plugin) { ... } //foldername it will be delivered automatically by the name of the class of value
+
 ```
 
 ### Using schema
