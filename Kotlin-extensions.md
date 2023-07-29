@@ -47,11 +47,11 @@ import me.redtea.carcadex.kotlin.extensions.*
 val plugin: Plugin = this
 val json = Json { prettyPrint = true }
 
-val repo = repo<String, Test> {
-    this.plugin = plugin
-    folderName = "tests"
+val repo = repo<String, Test>("tests", plugin) {
     save = json::encodeToString
     load = json::decodeFromString
+
+   fileExt = "json" //not requires
 }
 ```
 
@@ -61,8 +61,7 @@ import me.redtea.carcadex.kotlin.extensions.*
 
 val schema: SchemaStrategy<String, Test> = ..
 
-val repo = repo<String, Test> {
-    folder = File("data/test")
+val repo = repo<String, Test>(File("data/test")) {
     schemaStrategy = schema
 }
 ```
