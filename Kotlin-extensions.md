@@ -87,7 +87,6 @@ messages {
 
 ```kotlin
 fun CommandSender.send(message: Message) //sends message to player
-fun CommandSender.sendMessage(message: Message) //just allias for send(Message)
 
 fun matchMaterial(material: String): Material //get material from string
 ```
