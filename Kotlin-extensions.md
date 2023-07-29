@@ -13,9 +13,7 @@ import me.redtea.carcadex.kotlin.extensions.*
 
 val json = Json { prettyPrint = true }
     
-val repo = repo<String, Test> {
-    folder = File("data")
-
+val repo = repo<String, Test>(File("data")) {
     save {
         json.encodeToString(it)
     }
