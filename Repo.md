@@ -84,7 +84,7 @@ see [SchemaStrategy.java](https://github.com/iRedTea/CarcadeX/blob/main/src/main
 
 Check examples:<br>
 [MainPlugin.java](https://github.com/iRedTea/CarcadeX/blob/main/examples/schema/MainPlugin.java)<br>
-[MainPlugin.java](https://github.com/iRedTea/CarcadeX/blob/main/examples/schema/MainPlugin.java)<br>
+[User.java](https://github.com/iRedTea/CarcadeX/blob/main/examples/schema/User.java)<br>
 [UserSchema.java](https://github.com/iRedTea/CarcadeX/blob/main/examples/schema/UserSchema.java)
 
 
