@@ -41,15 +41,6 @@ val repo = repo<String, Test>(File("data/test")) {
 ```kotlin
 import me.redtea.carcadex.kotlin.extensions.*
 
-## Other Repo extensions
-
-Also you can use simple set syntax:
-
-```kotlin
-val repo = ...
-repo["Key"] = Value("Key", ...)
-```
-
 val plugin: Plugin = this
 val json = Json { prettyPrint = true }
 
@@ -64,6 +55,15 @@ val repo = repo<String, Test>("tests", plugin) {
 
 val testRepo = repo<String, Test>(plugin) { ... } //foldername it will be delivered automatically by the name of the class of value
 
+```
+
+## Other Repo extensions
+
+Also you can use simple set syntax
+
+```kotlin
+val repo = ...
+repo["Key"] = Value("Key", ...)
 ```
 
 ### Using schema
