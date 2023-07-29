@@ -1,4 +1,4 @@
-# Repo builder
+# Repo and repo builder
 
 For class
 
@@ -57,15 +57,6 @@ val testRepo = repo<String, Test>(plugin) { ... } //foldername it will be delive
 
 ```
 
-## Other Repo extensions
-
-Also you can use simple set syntax
-
-```kotlin
-val repo = ...
-repo["Key"] = Value("Key", ...)
-```
-
 ### Using schema
 ```kotlin
 import me.redtea.carcadex.kotlin.extensions.*
@@ -78,6 +69,15 @@ val repo = repo<String, Test> {
     //also you can use all optional functions of RepoBuilder
     concurrent()
 }
+```
+
+## Other Repo extensions
+
+Also you can use simple set syntax
+
+```kotlin
+val repo = ...
+repo["Key"] = Value("Key", ...)
 ```
 
 # Messages builder
