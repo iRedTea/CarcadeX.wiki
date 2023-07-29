@@ -37,16 +37,18 @@ val repo = repo<String, Test>(File("data/test")) {
 }
 ```
 
+### Using plugin
+```kotlin
+import me.redtea.carcadex.kotlin.extensions.*
+
+## Other Repo extensions
+
 Also you can use simple set syntax:
 
 ```kotlin
 val repo = ...
 repo["Key"] = Value("Key", ...)
 ```
-
-### Using plugin
-```kotlin
-import me.redtea.carcadex.kotlin.extensions.*
 
 val plugin: Plugin = this
 val json = Json { prettyPrint = true }
