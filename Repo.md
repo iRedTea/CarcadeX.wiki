@@ -163,6 +163,20 @@ see [MutableRepo.java](https://github.com/iRedTea/CarcadeX/blob/main/src/main/ja
 
 `saveAll` - save all elements in cache to permament memory
 
+# YamlRepo
+<p>Implementation of immutable repo. Takes data from a file in YAML markup. Requires implementing ParseStrategy#fromYaml(FileConfiguration) to get the parse from the file.</p>
+<p>For example:</p>
+
+```java
+Repo<String, List<Integer>> capacity = new YamlRepo<>(
+    new File(getDataFolder(), "capacity.yml"),
+    this,
+    conf -> conf.getKeys(false).stream().collect(Collectors.toMap(
+        value -> value,
+        conf::getIntegerList))
+);
+```
+
 # Kotlin
 
 see [RepoBuilderKt](https://github.com/iRedTea/CarcadeX/wiki/Kotlin-extensions#repo-builder)
