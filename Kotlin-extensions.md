@@ -65,6 +65,9 @@ val schema: SchemaStrategy<String, Test> = ..
 
 val repo = repo<String, Test> {
     schemaStrategy = schema
+
+    //also you can use all optional functions of RepoBuilder
+    concurrent()
 }
 ```
 
