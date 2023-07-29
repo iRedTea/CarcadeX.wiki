@@ -171,6 +171,8 @@ see [CacheRepo.java](https://github.com/iRedTea/CarcadeX/blob/main/src/main/java
 
 extends MutableRepo
 
+You can cast return value from RepoBuilder#build to this type.
+
 `loadToCache(K)` - load from permament memoryto cache by key
 
 `removeFromCache(K)` - remove from cache by key
