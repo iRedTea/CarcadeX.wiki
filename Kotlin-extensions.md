@@ -37,6 +37,13 @@ val repo = repo<String, Test>(File("data/test")) {
 }
 ```
 
+Also you can use simple set syntax:
+
+```kotlin
+val repo = ...
+repo["Key"] = Value("Key", ...)
+```
+
 ### Using plugin
 ```kotlin
 import me.redtea.carcadex.kotlin.extensions.*
