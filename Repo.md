@@ -157,11 +157,23 @@ see [Repo.java](https://github.com/iRedTea/CarcadeX/blob/main/src/main/java/me/r
 
 see [MutableRepo.java](https://github.com/iRedTea/CarcadeX/blob/main/src/main/java/me/redtea/carcadex/repo/MutableRepo.java)
 
+extends Repo
+
 `set(K, V);` - save element into repo
 
 `remove(K)` - remove element from repo
 
 `saveAll` - save all elements in cache to permament memory
+
+# CacheRepo (description of methods)
+
+see [CacheRepo.java](https://github.com/iRedTea/CarcadeX/blob/main/src/main/java/me/redtea/carcadex/repo/impl/CacheRepo.java)
+
+extends MutableRepo
+
+`loadToCache(K)` - load from permament memoryto cache by key
+
+`removeFromCache(K)` - remove from cache by key
 
 # YamlRepo
 <p>Implementation of immutable repo. Takes data from a file in YAML markup. Requires implementing ParseStrategy#fromYaml(FileConfiguration) to get the parse from the file.</p>
