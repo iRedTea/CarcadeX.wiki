@@ -32,8 +32,7 @@ import me.redtea.carcadex.kotlin.extensions.*
 
 val json = Json { prettyPrint = true }
 
-val repo = repo<String, Test> {
-    folder = File("data/test")
+val repo = repo<String, Test>(File("data/test")) {
     save = json::encodeToString
     load = json::decodeFromString
     filenameExtension = ".json" //no reqiured, default - empty string
