@@ -33,7 +33,7 @@ val json = Json { prettyPrint = true }
 val repo = repo<String, Test>(File("data/test")) {
     save = json::encodeToString
     load = json::decodeFromString
-    filenameExtension = ".json" //no reqiured, default - empty string
+    filenameExtension = "json" //no reqiured, default - empty string
 }
 ```
 
