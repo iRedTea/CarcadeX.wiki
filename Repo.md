@@ -18,7 +18,7 @@ In that case key has `String` type, value has `User` type.
 
 ## Getting RepoBuilder instance
 
-**Attention!** To create a repository, first of all (before set schema) **you must set the repository folder (as File) or Plugin and folder name**!
+**Attention!** If you not set schema with method `RepoBuilder#schema`. To create a repository, first of all (before set schema) **you must set the repository folder (as File) or Plugin and folder name**!
 
 To get an instance of the RepoBuilder class, you can use one of three static methods of class Repo:
 
