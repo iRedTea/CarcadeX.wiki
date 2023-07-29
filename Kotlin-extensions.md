@@ -63,7 +63,7 @@ import me.redtea.carcadex.kotlin.extensions.*
 
 val schema: SchemaStrategy<String, Test> = ..
 
-val repo = repo<String, Test>(File("data/test")) {
+val repo = repo<String, Test> {
     schemaStrategy = schema
 }
 ```
