@@ -134,6 +134,10 @@ You can enable logging or set your logger for repo:
 
 `RepoBuilder#concurrent` - uses ConcurrentHashMap for cache
 
+### MaxCacheSize
+
+`RepoBuilder#maxCacheSize` - set max cache size. If the count of elements is exceeded, some of the data in the cache will be cleared
+
 # Build repo
 
 If you have set all the required parameters, use `RepoBuilder#build`
